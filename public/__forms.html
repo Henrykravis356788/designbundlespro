@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Forms skeleton — Netlify build-time detection only</title>
+  </head>
+  <body>
+    <!-- Static skeleton for Netlify Forms build-time detection.
+         This file is never shown to users. -->
+    <form
+      name="custom-order"
+      method="POST"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      enctype="multipart/form-data"
+      hidden
+    >
+      <input type="hidden" name="form-name" value="custom-order" />
+      <input name="bot-field" />
+      <input name="name" />
+      <input name="email" type="email" />
+      <input name="whatsapp" type="tel" />
+      <textarea name="project_details"></textarea>
+      <select name="budget"></select>
+      <input name="reference_file" type="file" />
+    </form>
+  </body>
+</html>
